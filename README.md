@@ -51,7 +51,7 @@
 
 Includes on/off pairs that differ by shape, not only colour: Mic / Mic Off, Camera / Camera Off, Mute / Unmute, Lock / Unlock, Stream Start / Stop, Live / Offline, Nice / Naughty list.
 
-**How to get it:** the full edition is delivered through a private GitHub repository. Purchase details are on the author's [GitHub Sponsors page](https://github.com/sponsors/srdjankotarlic) — after the one-time sponsorship for this pack, you get a read-only invitation to the download repository.
+**How to get it — $7 one-time (launch price):** choose the **$7 one time** tier on [GitHub Sponsors](https://github.com/sponsors/srdjankotarlic). After payment you get a read-only invitation to the private download repository (personal GitHub account; delivery may take some time). No subscription.
 
 ## Install in 60 seconds
 
