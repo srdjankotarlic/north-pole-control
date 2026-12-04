@@ -79,6 +79,7 @@ Browse all packs on the **[showcase site](https://srdjankotarlic.github.io/strea
 
 | Pack | Made for |
 |---|---|
+| [On Air Control: ATEM](https://github.com/srdjankotarlic/on-air-control-atem) | ATEM switchers in live production |
 | [On Air Control: OBS Studio](https://github.com/srdjankotarlic/on-air-control-obs) | OBS Studio streaming and recording |
 | [On Air Control: Resolume Arena](https://github.com/srdjankotarlic/on-air-control-resolume) | VJs and live visuals |
 | [On Air Control: vMix](https://github.com/srdjankotarlic/on-air-control-vmix) | vMix live production |
