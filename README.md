@@ -73,6 +73,16 @@ Or simply drag any PNG/GIF from the unzipped folders onto a key.
 - **Can I re-upload or include them in my own pack?** No — please share the link to this page instead.
 - **Is the artwork open source?** No. The icons are free to use, not free to redistribute.
 
+## More packs
+
+Browse all packs on the **[showcase site](https://srdjankotarlic.github.io/stream-deck-icon-packs/)**. Each one has a free 20-key starter.
+
+| Pack | Made for |
+|---|---|
+| [On Air Control: OBS Studio](https://github.com/srdjankotarlic/on-air-control-obs) | OBS Studio streaming and recording |
+| [On Air Control: Resolume Arena](https://github.com/srdjankotarlic/on-air-control-resolume) | VJs and live visuals |
+| [On Air Control: vMix](https://github.com/srdjankotarlic/on-air-control-vmix) | vMix live production |
+
 ## Licence
 
 Free Starter: [LICENSE.txt](LICENSE.txt). Full edition: separate end-user licence included in the package.
